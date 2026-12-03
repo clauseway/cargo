@@ -4,7 +4,7 @@ package org.clauseway.shipping.location;
 // ABOUTME: package alone writes; other aggregates read it through its rules.
 
 import static org.clauseway.logic.unification.terms.LVal.lval;
-import static org.clauseway.pldb.relations.Ignored.ignored;
+import static org.clauseway.pldb.relations.markers.Ignored.ignored;
 
 import org.clauseway.logic.unification.terms.Unifiable;
 import org.clauseway.pldb.AnswerSource;
