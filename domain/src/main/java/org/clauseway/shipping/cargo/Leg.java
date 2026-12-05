@@ -5,7 +5,7 @@ package org.clauseway.shipping.cargo;
 
 import static org.clauseway.logic.unification.terms.LVal.lval;
 import static org.clauseway.logic.unification.terms.LVar.lvar;
-import static org.clauseway.pldb.relations.Ignored.ignored;
+import static org.clauseway.pldb.relations.markers.Ignored.ignored;
 
 import java.time.Instant;
 import lombok.AccessLevel;
